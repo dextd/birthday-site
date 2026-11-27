@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd1c2"/><stop offset="1" stop-color="#ff9fa0"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".42" r=".6"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="800" height="800" fill="url(#bg)"/>
+<rect width="800" height="800" fill="url(#glow)"/>
+
+<ellipse cx="400" cy="720" rx="270" ry="190" fill="#2e2a38"/>
+<path d="M200 318 L224 128 L372 244 Z" fill="#2e2a38" stroke="#15121c" stroke-width="6" stroke-linejoin="round"/>
+<path d="M600 318 L576 128 L428 244 Z" fill="#2e2a38" stroke="#15121c" stroke-width="6" stroke-linejoin="round"/>
+<path d="M236 262 L246 176 L318 232 Z" fill="#f4a3b8"/>
+<path d="M564 262 L554 176 L482 232 Z" fill="#f4a3b8"/>
+<ellipse cx="400" cy="408" rx="232" ry="196" fill="#2e2a38" stroke="#15121c" stroke-width="6"/>
+
+<circle cx="262" cy="474" r="36" fill="#ff8fb1" opacity=".45"/>
+<circle cx="538" cy="474" r="36" fill="#ff8fb1" opacity=".45"/>
+<ellipse cx="400" cy="478" rx="66" ry="46" fill="#4d4760"/>
+<ellipse cx="320" cy="392" rx="42" ry="34" fill="#fff" stroke="#2b1a2e" stroke-width="6"/><circle cx="340" cy="398" r="17" fill="#2b1a2e"/><path d="M275 386 A45 38 0 0 1 365 386 Z" fill="#2e2a38" stroke="#2b1a2e" stroke-width="6" stroke-linejoin="round"/><ellipse cx="480" cy="392" rx="42" ry="34" fill="#fff" stroke="#2b1a2e" stroke-width="6"/><circle cx="500" cy="398" r="17" fill="#2b1a2e"/><path d="M435 386 A45 38 0 0 1 525 386 Z" fill="#2e2a38" stroke="#2b1a2e" stroke-width="6" stroke-linejoin="round"/>
+<path d="M374 442 Q400 430 426 442 Q414 470 400 472 Q386 470 374 442 Z" fill="#e8467c"/>
+<path d="M400 470 L400 490 M400 490 Q380 512 356 496 M400 490 Q420 512 444 496" stroke="#2b1a2e" stroke-width="5" fill="none" stroke-linecap="round"/>
+<g stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity=".85">
+<path d="M296 484 L150 460"/><path d="M296 500 L146 508"/><path d="M296 516 L160 556"/>
+<path d="M504 484 L650 460"/><path d="M504 500 L654 508"/><path d="M504 516 L640 556"/>
+</g>
+
+<ellipse cx="290" cy="772" rx="78" ry="50" fill="#2e2a38" stroke="#15121c" stroke-width="6"/>
+<ellipse cx="510" cy="772" rx="78" ry="50" fill="#2e2a38" stroke="#15121c" stroke-width="6"/>
+</svg>
